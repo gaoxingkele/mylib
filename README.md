@@ -7,6 +7,10 @@
 - User-level Codex skills are installed as junctions into curated sources under this repository.
 - **技能来源/用处/效果/路由全知识 → 见 [`WIKI.md`](WIKI.md)**（2026-08-29 起，技能变动同步更新）
 
+## GitHub 同步
+
+本机的 Windows 任务 `Mylib-GitHub-Sync` 在当前用户登录期间每小时同步已提交的 `main` 与 GitHub `origin/main`。远端领先时仅快进，本地领先时推送；分叉或传入提交与工作区冲突时保留现场。可在 `%LOCALAPPDATA%/MylibGitSync/last-result.txt` 查看最近结果。[同步脚本](tools/sync-mylib.ps1)
+
 ## Coding Agent 中央 MCP
 
 - [Agent Hub 试点源码与接入说明](tools/agent-hub/README.md)包含多机任务上报、额度采集、窗口反馈、mylib 经验回流和 SQLite 备份换库。
@@ -18,6 +22,7 @@
 - Three complete upstream skill snapshots, pinned provenance and licenses; current guides, templates and numbered evidence govern every draft.
 - Runtime registers only `proposal-writing` through `skill-runtime/routers/proposal-writing`; leaf skills load on demand.
 - [Cross-panel review](proposal-writing/skills/cross-panel-review/SKILL.md) supports independent specialist reviews, conflict resolution and version-by-version scoring with reciprocal votes.
+- [Pitch deck reviewer](skills/pitch-deck-reviewer/SKILL.md) assesses investor presentations slide by slide across eight weighted dimensions. For government-funded pilots, retain the call's own template and evidence criteria.
 - Power-grid proposal review uses [the domain adapter](proposal-writing/references/power-grid-review.md), reusable competency cards and a local source-applicability checker; current calls and evidence govern requirements.
 
 ## Patent application toolkit

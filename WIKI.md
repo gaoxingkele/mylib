@@ -2,7 +2,13 @@
 
 > 单一事实源：`D:/aicoding/mylib`。四端（Claude Code / Codex / Kimi / Grok Build）以 junction 引用，不做第二份副本。
 > 本 wiki 记录每个技能的来源、用处、实测效果与路由关系。更新技能时同步更新本文件。
-> 最后更新：2026-10-27
+> 最后更新：2026-12-08
+
+## 商业计划书评审
+
+- [pitch-deck-reviewer](skills/pitch-deck-reviewer/SKILL.md) 用八个加权维度和逐页证据审视投资叙事、采购需求、竞争、财务、团队和资金用途。[量表](skills/pitch-deck-reviewer/references/evaluation-framework.md)与[输出模板](skills/pitch-deck-reviewer/references/output-template.md)随包存放。
+- 上游为 [OneWave-AI/claude-skills 固定版本](https://github.com/OneWave-AI/claude-skills/tree/57e9c62bc97c0e941c79811f2a460bcb109bfa72/pitch-deck-reviewer)，2026-12-08 引入，附 [MIT 许可证](skills/pitch-deck-reviewer/LICENSE)。包内四个 Markdown 文件及许可证已逐件按上游 Git blob 校验。
+- 科技中试项目可用本技能定位商业证据缺口，用[多专家交叉评审](proposal-writing/skills/cross-panel-review/SKILL.md)复核采购、交付、财务之间的取舍。投资演示稿的加权分仅评价材料对投资机会的说明程度，政府项目按当期模板评议。具体项目和评审结果保存在相应项目目录。
 
 ---
 
