@@ -15,6 +15,11 @@
 
 - [Agent Hub 试点源码与接入说明](tools/agent-hub/README.md)包含多机任务上报、额度采集、窗口反馈、mylib 经验回流和 SQLite 备份换库。
 
+## 百度网盘上传 / 下载
+
+- [`baidu_netdisk/`](baidu_netdisk/README.md)：BaiduPCS-Go 封装（`login_bduss` / `ls` / `mkdir` / `upload` / `download`，整盘可访问）＋按月打包增量上传（`pack_and_upload_by_month`，签名变化才重传）。
+- 凭证只保存在本机 `%APPDATA%\BaiduPCS-Go`，BDUSS/STOKEN 不入库；Git Bash 直接调 exe 需 `MSYS_NO_PATHCONV=1`。
+
 ## Proposal writing / 申报书
 
 - Main module: [`proposal-writing/`](proposal-writing/README.md), entry [`SKILL.md`](proposal-writing/SKILL.md).
